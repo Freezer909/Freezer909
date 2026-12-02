@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./exciting-usagi.gif" width="220" alt="An excited Usagi">
+  <img src="./UsagiWalk.gif" width="500" alt="An excited Usagi">
 </p>
 
 <h1 align="center">Sup Gang 😛</h1>
